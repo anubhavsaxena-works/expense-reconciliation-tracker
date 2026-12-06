@@ -1,0 +1,15 @@
+txn_id,date,merchant,amount_inr
+C001,2026-03-02,Taj Vivanta Gurugram,18450.00
+C002,2026-03-03,Uber India,642.00
+C003,2026-03-05,Blue Tokai Coffee,1380.00
+C004,2026-03-06,Air India,24310.00
+C005,2026-03-09,Ola Cabs,512.00
+C006,2026-03-11,Cafe Delhi Heights,6240.00
+C007,2026-03-12,Amazon India,3499.00
+C008,2026-03-14,Marriott Bonvoy Delhi,21800.00
+C009,2026-03-17,Uber India,785.00
+C010,2026-03-19,IndiGo,9120.00
+C011,2026-03-21,Bukhara ITC Maurya,14700.00
+C012,2026-03-24,Staples Office Supplies,2210.00
+C013,2026-03-26,Uber India,455.00
+C014,2026-03-28,Vistara,17650.00
