@@ -1,0 +1,12 @@
+report_id,line_id,date,merchant,amount_inr,category,status
+R101,L1,2026-03-02,Taj Vivanta Gurugram,18450.00,Hotel,Approved
+R101,L2,2026-03-03,Uber India,642.00,Local travel,Approved
+R101,L3,2026-03-06,Air India,24310.00,Air travel,Approved
+R102,L1,2026-03-05,Blue Tokai Coffee,1380.00,Meals,Approved
+R102,L2,2026-03-09,Ola Cabs,520.00,Local travel,Approved
+R102,L3,2026-03-11,Cafe Delhi Heights,6240.00,Team meal,Approved
+R103,L1,2026-03-14,Marriott Bonvoy Delhi,21800.00,Hotel,Approved
+R103,L2,2026-03-17,Uber India,785.00,Local travel,Approved
+R103,L3,2026-03-19,IndiGo,9120.00,Air travel,Approved
+R104,L1,2026-03-21,Bukhara ITC Maurya,14700.00,Client dinner,Approved
+R104,L2,2026-03-27,Dominos Pizza,1890.00,Team meal,Approved
